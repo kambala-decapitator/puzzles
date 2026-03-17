@@ -1,0 +1,3 @@
+[submodule "puzzles-unreleased"]
+	path = puzzles-unreleased
+	url = https://github.com/x-sheep/puzzles-unreleased.git
