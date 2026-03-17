@@ -1,4 +1,4 @@
-set(CMAKE_OSX_DEPLOYMENT_TARGET 10.6)
+set(CMAKE_OSX_DEPLOYMENT_TARGET "10.6" CACHE STRING "")
 find_program(HALIBUT halibut)
 if(NOT HALIBUT)
   message(WARNING "HTML documentation cannot be built (did not find halibut)")
@@ -10,7 +10,7 @@ set(CPACK_DMG_VOLUME_NAME "Simon Tatham's Puzzle Collection")
 include(CPack)
 set(build_individual_puzzles FALSE)
 
-set(CMAKE_OSX_ARCHITECTURES arm64 x86_64)
+set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64" CACHE STRING "")
 
 set(build_gui_programs FALSE) # they don't really fit in the OS X GUI model
 
